@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>武家代 · 个人主页</title>
+  <meta name="description" content="武家代个人网站 — CS Student · Java Developer · 持续探索中">
+
+  <!-- Google Fonts: DM Serif Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (cdnjs) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== Navigation ========== -->
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="#hero">WJD</a>
+    <ul class="nav-links">
+      <li><a href="#about" data-section="about">关于我</a></li>
+      <li><a href="#skills" data-section="skills">技能</a></li>
+      <li><a href="#projects" data-section="projects">项目</a></li>
+      <li><a href="#experience" data-section="experience">经历</a></li>
+      <li><a href="#honors" data-section="honors">荣誉</a></li>
+      <li><a href="#links" data-section="links">入口</a></li>
+      <li><a href="#contact" data-section="contact">联系</a></li>
+      <li>
+        <a class="nav-resume-btn" href="assets/武家代_Java.pdf" download>
+          简历 <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" aria-label="菜单">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ========== Hero ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <span class="hero-tag">湖南理工大学 · 计算机科学与技术 · 2026届</span>
+      <h1 class="hero-name">武家代</h1>
+      <p class="hero-name-en">Wu Jiadai</p>
+      <div class="hero-divider"></div>
+      <p class="hero-slogan">
+        <span>CS Student</span> · <span>Java Developer</span> · 持续探索中
+      </p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#projects">
+          查看项目 <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a class="btn-outline" href="assets/武家代_Java.pdf" download>
+          下载简历 <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== About ========== -->
+  <section id="about" style="background: var(--bg-secondary);">
+    <div class="section reveal">
+      <p class="section-label">About Me</p>
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+
+        <!-- 左：基本信息 -->
+        <div>
+          <div class="about-info-list">
+            <div class="about-info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <div class="about-info-item-label">籍贯</div>
+                <div class="about-info-item-value">河北 · 张家口</div>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <div class="about-info-item-label">院校</div>
+                <div class="about-info-item-value">湖南理工大学</div>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-laptop-code"></i>
+              <div>
+                <div class="about-info-item-label">专业</div>
+                <div class="about-info-item-value">计算机科学与技术</div>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <div class="about-info-item-label">语言能力</div>
+                <div class="about-info-item-value">普通话二级甲等 · 英语 CET-4</div>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-id-card"></i>
+              <div>
+                <div class="about-info-item-label">证书</div>
+                <div class="about-info-item-value">驾驶证</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右：教育经历 -->
+        <div>
+          <div class="about-edu-card">
+            <div class="about-edu-card-header">
+              <div class="about-edu-school">湖南理工大学</div>
+              <div class="about-edu-period">2022.09 — 2026.06</div>
+            </div>
+            <div class="about-edu-major">本科 · 计算机科学与技术</div>
+            <div class="about-cert-item" style="margin-bottom:0.8rem;">
+              <i class="fa-solid fa-ranking-star"></i>
+              <span>专业排名前 10%</span>
+            </div>
+            <div style="font-size:0.78rem;color:var(--text-secondary);margin-bottom:0.5rem;letter-spacing:0.04em;">核心课程</div>
+            <div class="about-edu-tags">
+              <span class="tag">JavaWeb</span>
+              <span class="tag">数据结构</span>
+              <span class="tag">计算机组成原理</span>
+              <span class="tag">操作系统</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Skills ========== -->
+  <section id="skills">
+    <div class="section reveal">
+      <p class="section-label">Expertise</p>
+      <h2 class="section-title">专业技能</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-brands fa-java"></i>
+            <span class="skill-card-title">语言基础</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">反射机制</span>
+            <span class="skill-tag">异常处理</span>
+            <span class="skill-tag">单元测试</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-layer-group"></i>
+            <span class="skill-card-title">后端框架</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">MyBatis</span>
+            <span class="skill-tag">MyBatis-Plus</span>
+            <span class="skill-tag">Spring MVC</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-database"></i>
+            <span class="skill-card-title">数据库</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">索引 / 锁 / 事务</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">持久化机制</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-cubes"></i>
+            <span class="skill-card-title">中间件</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Redis 缓存</span>
+            <span class="skill-tag">消息队列 MQ</span>
+            <span class="skill-tag">Redisson 分布式锁</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-microchip"></i>
+            <span class="skill-card-title">JVM</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">类加载机制</span>
+            <span class="skill-tag">垃圾回收</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-wrench"></i>
+            <span class="skill-card-title">工具链</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Maven</span>
+            <span class="skill-tag">APIFox</span>
+            <span class="skill-tag">JUnit</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-brands fa-vuejs"></i>
+            <span class="skill-card-title">前端</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag">Vue.js</span>
+            <span class="skill-tag">前后端分离</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-robot"></i>
+            <span class="skill-card-title">AI 编程</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Vibe Coding</span>
+            <span class="skill-tag">Claude Code</span>
+            <span class="skill-tag">AI 编程流程</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Projects ========== -->
+  <section id="projects" style="background: var(--bg-secondary);">
+    <div class="section reveal">
+      <p class="section-label">Projects</p>
+      <h2 class="section-title">项目经历</h2>
+
+      <div class="project-card">
+        <div class="project-card-header">
+          <span class="project-title">CampusHub</span>
+          <span class="project-period">2026.02 — 至今</span>
+        </div>
+        <div class="project-role">项目负责人 · 校园活动管理平台</div>
+        <p class="project-desc">
+          前后端分离的校园活动管理平台，实现用户登录管理、活动管理、活动数据统计、报名审核管理等功能。
+        </p>
+        <div class="project-stack">
+          <span class="tag tag-accent">Spring Boot</span>
+          <span class="tag tag-accent">MyBatis</span>
+          <span class="tag tag-accent">MySQL</span>
+          <span class="tag tag-accent">Redis</span>
+        </div>
+        <div class="project-highlights">
+          <div class="project-highlight-item">
+            采用 AccessToken（短期）+ RefreshToken（长期）双 Token 机制，通过自定义拦截器统一鉴权，结合 Redis 黑名单实现安全退出登录。
+          </div>
+          <div class="project-highlight-item">
+            引入 Redis 对高频接口进行多级缓存优化，覆盖邮件验证码、JWT 黑名单、角色徽章、活动详情、统计数据、公告列表共 6 个场景。
+          </div>
+          <div class="project-highlight-item">
+            基于 Redisson 实现分布式锁，对用户报名操作加锁，防止并发场景下的名额超卖问题。
+          </div>
+          <div class="project-highlight-item">
+            集成 Spring Mail 实现邮件验证码发送，结合 Redis TTL 管理验证码生命周期，支持注册验证和密码重置两种场景，实现 60 秒发送频率限制防刷。
+          </div>
+          <div class="project-highlight-item">
+            基于 Vibe Coding + Claude Code 完成前端页面设计与前后端联调。
+          </div>
+        </div>
+        <div style="margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--border);display:flex;align-items:center;gap:0.6rem;">
+          <i class="fa-brands fa-github" style="color:var(--text-secondary);font-size:0.9rem;"></i>
+          <span style="font-size:0.8rem;color:var(--text-secondary);">源码托管于 GitHub · 私有仓库</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== Experience ========== -->
+  <section id="experience">
+    <div class="section reveal">
+      <p class="section-label">Experience</p>
+      <h2 class="section-title">经历</h2>
+      <div class="experience-list">
+
+        <!-- 实习经历 -->
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <span class="exp-org">弘成科技发展有限公司</span>
+            <span class="exp-period">2025.09 — 2025.11</span>
+          </div>
+          <div class="exp-role">实习生 · 后端开发</div>
+          <div class="exp-stack">
+            <span class="tag tag-accent">Spring Boot</span>
+            <span class="tag tag-accent">MyBatis</span>
+            <span class="tag tag-accent">MySQL</span>
+            <span class="tag tag-accent">鸿蒙前端</span>
+          </div>
+          <div class="exp-highlights">
+            <div class="exp-highlight-item">
+              基于 Java 与鸿蒙生态，完成轻量级电商平台从 0 到 1 的架构设计与全栈开发，实现商品管理、订单交易等核心业务闭环。
+            </div>
+            <div class="exp-highlight-item">
+              独立完成数据库表结构设计（ER 图）与持久层开发，通过 MyBatis 动态 SQL 实现高效 CRUD 操作，并基于 MySQL 实现分页查询。
+            </div>
+            <div class="exp-highlight-item">
+              组织团队协作与接口规范制定，协助设计 RESTful 风格 API 文档，通过 APIFox 进行接口联调，消除前后端信息差。
+            </div>
+            <div class="exp-highlight-item">
+              基于 JUnit 单元测试和 APIFox 接口测试验证登录功能稳定性，保障 JWT 鉴权与 Token 刷新机制的可靠性。
+            </div>
+          </div>
+        </div>
+
+        <!-- 校园实践 -->
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <span class="exp-org">湖南理工大学信息学院 · 党建宣传部</span>
+            <span class="exp-period">2023.05 — 2025.05</span>
+          </div>
+          <div class="exp-role">部长 · 党建宣传运营与部门统筹</div>
+          <div class="exp-highlights">
+            <div class="exp-highlight-item">
+              运营学院官网及党建公众号，独立完成 20+ 篇主题活动推文撰写与配图设计，单篇最高阅读量达 1000+。
+            </div>
+            <div class="exp-highlight-item">
+              作为部门核心联络人，协调 3 个部门资源，推动核心党建任务 100% 落地。
+            </div>
+            <div class="exp-highlight-item">
+              协助策划执行 10+ 场党建活动，负责宣传文案、现场布置与后期报道。
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Honors ========== -->
+  <section id="honors" style="background: var(--bg-secondary);">
+    <div class="section reveal">
+      <p class="section-label">Honors</p>
+      <h2 class="section-title">荣誉奖项</h2>
+      <div class="honors-grid">
+
+        <div class="honor-card">
+          <i class="fa-solid fa-trophy honor-icon"></i>
+          <div>
+            <div class="honor-title">蓝桥杯省赛三等奖</div>
+            <div class="honor-sub">全国性编程竞赛 · 省级</div>
+          </div>
+        </div>
+
+        <div class="honor-card">
+          <i class="fa-solid fa-star honor-icon"></i>
+          <div>
+            <div class="honor-title">校级五四优秀团员</div>
+            <div class="honor-sub">湖南理工大学</div>
+          </div>
+        </div>
+
+        <div class="honor-card">
+          <i class="fa-solid fa-ranking-star honor-icon"></i>
+          <div>
+            <div class="honor-title">专业排名前 10%</div>
+            <div class="honor-sub">计算机科学与技术专业</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Links ========== -->
+  <section id="links">
+    <div class="section reveal">
+      <p class="section-label">Find Me</p>
+      <h2 class="section-title">快捷入口</h2>
+      <div class="links-grid">
+
+        <a class="link-card" href="https://www.yuque.com/yuqueyonghuo3nbiw" target="_blank" rel="noopener noreferrer">
+          <div class="link-card-icon">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <div>
+            <div class="link-card-title">语雀知识库</div>
+            <div class="link-card-sub">个人笔记与技术沉淀</div>
+          </div>
+          <i class="fa-solid fa-arrow-up-right-from-square link-card-arrow"></i>
+        </a>
+
+        <a class="link-card" href="https://github.com/infernal-affairs" target="_blank" rel="noopener noreferrer">
+          <div class="link-card-icon">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <div>
+            <div class="link-card-title">GitHub</div>
+            <div class="link-card-sub">infernal-affairs</div>
+          </div>
+          <i class="fa-solid fa-arrow-up-right-from-square link-card-arrow"></i>
+        </a>
+
+        <a class="link-card" href="https://www.hnist.cn/" target="_blank" rel="noopener noreferrer">
+          <div class="link-card-icon">
+            <i class="fa-solid fa-school"></i>
+          </div>
+          <div>
+            <div class="link-card-title">湖南理工大学</div>
+            <div class="link-card-sub">hnist.cn</div>
+          </div>
+          <i class="fa-solid fa-arrow-up-right-from-square link-card-arrow"></i>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact ========== -->
+  <section id="contact" style="background: var(--bg-secondary);">
+    <div class="section reveal">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">联系我</h2>
+      <div class="contact-wrap">
+        <button class="contact-email" id="copyEmailBtn">
+          <i class="fa-solid fa-envelope"></i>
+          1822478641@qq.com
+        </button>
+        <span class="contact-copy-hint" id="copyHint">点击复制邮箱</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    © 2026 武家代 · Wu Jiadai &nbsp;·&nbsp; Built with Vibe Coding
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
